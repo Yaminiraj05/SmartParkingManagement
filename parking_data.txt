@@ -1,0 +1,12 @@
+1|Regular|Available|||0|0
+2|Regular|Available|||0|0
+3|Regular|Available|||0|0
+4|Regular|Available|||0|0
+5|Regular|Occupied|0516|5|1796841115|13
+6|Regular|Available|||0|0
+7|Regular|Available|||0|0
+8|Regular|Available|||0|0
+9|EV|Available|||0|0
+10|EV|Available|||0|0
+11|Emergency|Available|||0|0
+12|Emergency|Available|||0|0
